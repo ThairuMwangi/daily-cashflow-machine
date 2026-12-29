@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>January 2027 — 50 Clients Cloud &amp; Desktop Console | Daniel Thairu Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #F3F0E8;
+      --surface: #FAF8F3;
+      --ink: #111111;
+      --muted: #55534E;
+      --vermilion: #D9381E;
+      --cobalt: #18479E;
+      --emerald: #0F6848;
+      --ochre: #D49B0B;
+      --rule: 1.5px solid #111111;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .mono { font-family: 'IBM Plex Mono', monospace; }
+    h1, h2, h3, .grotesk { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.03em; }
+
+    .colophon {
+      background: var(--ink);
+      color: var(--paper);
+      padding: 10px 3%;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      border-bottom: 3px solid var(--emerald);
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: var(--rule);
+      padding: 16px 3%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .lockup { display: flex; align-items: center; gap: 14px; }
+    .mark {
+      width: 44px; height: 44px; background: var(--ink); color: var(--paper);
+      display: grid; place-items: center; font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700; font-size: 19px;
+    }
+    .btn {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 9px 12px;
+      border: var(--rule);
+      background: #fff;
+      color: var(--ink);
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-align: center;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+    }
+    .btn:hover:not(:disabled) { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--ink); }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+    .btn-ink { background: var(--ink); color: var(--paper); }
+    .btn-red { background: var(--vermilion); color: #fff; }
+    .btn-blue { background: var(--cobalt); color: #fff; }
+    .btn-green { background: var(--emerald); color: #fff; }
+    .btn-gold { background: #F2B705; color: var(--ink); }
+
+    .shell { max-width: 1480px; margin: 0 auto; padding: 24px 3% 72px; }
+
+    .wa-console {
+      border: 2px solid var(--ink);
+      background: #111614;
+      color: #F3F0E8;
+      padding: 20px 24px;
+      margin-bottom: 22px;
+      box-shadow: 8px 8px 0 var(--emerald);
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 20px;
+      align-items: center;
+    }
+    .wa-next-title { font-family: 'Space Grotesk', sans-serif; font-size: 21px; margin-top: 6px; color: #FFFFFF; }
+    .wa-btn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .wa-status-bar {
+      grid-column: 1 / -1;
+      border-top: 1px solid rgba(255,255,255,0.16);
+      padding-top: 11px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11.5px;
+      color: #A7F3D0;
+    }
+
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      border: var(--rule);
+      background: #fff;
+      margin-bottom: 22px;
+    }
+    .kpi { padding: 16px 20px; border-right: var(--rule); }
+    .kpi:last-child { border-right: none; }
+    .kpi-num { font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700; line-height: 1; }
+    .kpi-lbl { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
+
+    .filters {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+      padding: 14px 16px;
+      border: var(--rule);
+      background: var(--surface);
+    }
+    .tab-row { display: flex; gap: 6px; flex-wrap: wrap; }
+    .ftab {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      padding: 7px 11px;
+      border: 1px solid var(--ink);
+      background: #fff;
+      cursor: pointer;
+    }
+    .ftab.active { background: var(--ink); color: var(--paper); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(410px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      border: var(--rule);
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 6px 6px 0 var(--ink);
+    }
+    .card.is-hot {
+      border: 2.5px solid var(--ochre);
+      box-shadow: 8px 8px 0 var(--ochre);
+    }
+    .card-top {
+      padding: 12px 18px;
+      border-bottom: var(--rule);
+      background: var(--surface);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .idx-pill {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      padding: 3px 8px;
+      background: var(--ink);
+      color: var(--paper);
+    }
+    .status-sel {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 8px;
+      border: 1px solid var(--ink);
+      background: #fff;
+    }
+    .preview-frame {
+      display: block;
+      height: 245px;
+      border-bottom: var(--rule);
+      overflow: hidden;
+      background: #DDD9D0;
+      position: relative;
+    }
+    .preview-frame img {
+      width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block;
+    }
+    .geo-badge {
+      position: absolute; bottom: 8px; right: 8px; background: rgba(17,17,17,0.88);
+      color: #F3F0E8; font-family: 'IBM Plex Mono', monospace; font-size: 9.5px;
+      letter-spacing: 0.08em; padding: 4px 8px;
+    }
+
+    .card-body { padding: 18px; display: flex; flex-direction: column; gap: 12px; flex: 1; justify-content: space-between; }
+    .sector-line { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; letter-spacing: 0.08em; color: var(--vermilion); text-transform: uppercase; font-weight: 600; }
+    .client-title { font-size: 20px; line-height: 1.15; margin-top: 3px; }
+    .contact-row { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--ink); margin-top: 4px; }
+    .offer-box { font-size: 12.5px; padding: 10px 12px; background: var(--paper); border-left: 3px solid var(--ink); }
+    .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .span-2 { grid-column: 1 / -1; }
+
+    .toast {
+      position: fixed; bottom: 22px; right: 22px; background: var(--ink); color: var(--paper);
+      border: 1.5px solid #22C55E; padding: 12px 18px; font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px; display: none; z-index: 999; max-width: 460px;
+    }
+    @media (max-width: 1024px) {
+      .wa-console { grid-template-columns: 1fr; }
+      .kpi-strip { grid-template-columns: 1fr 1fr; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="colophon">
+    <span id="envBadge">DANIEL THAIRU STUDIO // JANUARY 2027 CLOUD &amp; DESKTOP OUTREACH CONSOLE</span>
+    <span>50 VERIFIED KENYAN CLIENTS // BESPOKE NON-REPEATING CAMPAIGN PROOFS</span>
+  </div>
+
+  <header>
+    <div class="lockup">
+      <div class="mark">DT</div>
+      <div>
+        <h1 style="font-size:20px; text-transform:uppercase;">January 2027 — 50 Clients Anywhere Console</h1>
+        <div class="mono" style="font-size:11px; color:var(--muted);">Works Online (Phone / Laptop / Tablet Anywhere) &amp; Locally on Desktop</div>
+      </div>
+    </div>
+    <div style="display:flex; gap:10px; flex-wrap:wrap;">
+      <button class="btn" onclick="exportCrmJson()">Export CRM Backup</button>
+      <a href="https://thairumwangi.github.io/daily-cashflow-machine/" target="_blank" class="btn btn-gold">Public Studio Portal ↗</a>
+    </div>
+  </header>
+
+  <main class="shell">
+    <!-- CLOUD + DESKTOP COMMAND BAR -->
+    <section class="wa-console">
+      <div>
+        <div class="mono" style="font-size:11px; color:#4ADE80; letter-spacing:0.12em;" id="modeKicker">CLOUD ANYWHERE MODE // PHONE &amp; DESKTOP READY</div>
+        <div class="wa-next-title" id="nextClientBanner">46 / 50 Pitches Delivered — Ready for Replies, Follow-Ups &amp; Closing!</div>
+        <div style="font-size:12.5px; color:#D1D5DB; margin-top:6px;">
+          From <strong>Desktop anywhere</strong>: click <em>"Copy Image + Open WA Desktop"</em> (copies the 300-DPI sample image to clipboard &amp; opens <code>whatsapp://</code>). From <strong>Phone anywhere</strong>: tap <em>"Mobile Share / WA Chat"</em> or <em>"Copy 2-Tier Closing Quote"</em>.
+        </div>
+      </div>
+
+      <div class="wa-btn-grid">
+        <button class="btn btn-gold" onclick="filterHotReplies()">
+          View Hot Replies (<span id="btnHotCnt">1</span>)
+        </button>
+        <button class="btn btn-green" onclick="filterAllSent()">
+          View 46 Pitched Clients
+        </button>
+        <button class="btn btn-blue span-2" id="btnLocalNext" onclick="dispatchNextLocal()" style="display:none;">
+          Local Engine: Auto-Send Next Unsent in WhatsApp Desktop →
+        </button>
+      </div>
+
+      <div class="wa-status-bar">
+        <span id="liveQueueLog">Tip: Client #04 (The Colosseum Combat &amp; Fitness — +254 720 952 241) replied "OK COOL" — click "Copy 2-Tier Closing Quote" on their card!</span>
+        <span id="queueProgressBadge">46 / 50 DELIVERED</span>
+      </div>
+    </section>
+
+    <section class="kpi-strip">
+      <div class="kpi">
+        <div class="kpi-num" style="color:var(--emerald);" id="kSent">46</div>
+        <div class="kpi-lbl">Delivered on WhatsApp</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-num" style="color:var(--ochre);" id="kHot">1</div>
+        <div class="kpi-lbl">Hot Replies to Close</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-num" style="color:var(--cobalt);" id="kPaid">0</div>
+        <div class="kpi-lbl">Closed January Deals</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-num" id="kSkipped" style="color:var(--muted);">4</div>
+        <div class="kpi-lbl">Not on WA (Skipped)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-num">KES 960K</div>
+        <div class="kpi-lbl">50-Client Pipeline</div>
+      </div>
+    </section>
+
+    <div class="filters">
+      <div class="tab-row">
+        <button class="ftab active" id="tabBtnAll" onclick="setDomain('all', this)">All 50</button>
+        <button class="ftab" id="tabBtnHot" onclick="setDomain('hot_only', this)">Hot Replies (<span id="tabHotCount">1</span>)</button>
+        <button class="ftab" id="tabBtnSent" onclick="setDomain('sent_only', this)">Delivered (<span id="tabSentCount">45</span>)</button>
+        <button class="ftab" onclick="setDomain('remaining', this)">Unsent (<span id="tabRemCount">0</span>)</button>
+        <button class="ftab" onclick="setDomain('fitness', this)">Gyms (6)</button>
+        <button class="ftab" onclick="setDomain('tech', this)">Laptops &amp; IT (7)</button>
+        <button class="ftab" onclick="setDomain('education', this)">Uniforms &amp; Schools (8)</button>
+        <button class="ftab" onclick="setDomain('industrial', this)">Solar, Kitchen &amp; Agro (10)</button>
+        <button class="ftab" onclick="setDomain('furniture', this)">Furniture (5)</button>
+        <button class="ftab" onclick="setDomain('automotive', this)">Car Yards (6)</button>
+        <button class="ftab" onclick="setDomain('property_movers', this)">Movers &amp; Realty (6)</button>
+        <button class="ftab" onclick="setDomain('clinical_optics', this)">Skin &amp; Optical (2)</button>
+      </div>
+      <input type="text" id="q" placeholder="Search business, road, or +254..." oninput="render()" style="padding:8px 12px; border:var(--rule); min-width:230px; font-family:inherit;" />
+    </div>
+
+    <div class="grid" id="grid"></div>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    let clients = [];
+    let statusMap = {};
+    let activeDomain = 'all';
+    const IS_LOCALHOST = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+    const CRM_KEY = 'dt_january_50_crm_v2';
+    const GEO_NAMES = [
+      'GEO-01 // SWISS SPLIT DIPTYCH',
+      'GEO-02 // EDITORIAL MASTHEAD',
+      'GEO-03 // BAUHAUS VERTICAL SPINE',
+      'GEO-04 // GALLERY DUAL-PLATE',
+      'GEO-05 // DIETER RAMS SPEC GRID',
+      'GEO-06 // MONUMENTAL YEAR-BLEED'
+    ];
+
+    function toast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.style.display = 'block';
+      clearTimeout(window._tt);
+      window._tt = setTimeout(() => { t.style.display = 'none'; }, 4200);
+    }
+
+    async function init() {
+      let data = null;
+      if (IS_LOCALHOST) {
+        document.getElementById('envBadge').textContent = 'DANIEL THAIRU STUDIO // LOCAL ENGINE + CLOUD SYNC ACTIVE';
+        document.getElementById('modeKicker').textContent = 'LOCAL DESKTOP ENGINE CONNECTED (LOCALHOST:3050)';
+        document.getElementById('btnLocalNext').style.display = 'inline-flex';
+        try {
+          const r = await fetch('/api/january-50/list');
+          if (r.ok) data = await r.json();
+        } catch (_) {}
+      }
+      if (!data) {
+        const r = await fetch('./january-50-data.json');
+        data = await r.json();
+      }
+
+      clients = data.clients || [];
+      let localSaved = {};
+      try { localSaved = JSON.parse(localStorage.getItem(CRM_KEY) || '{}'); } catch (_) {}
+      // Server/JSON snapshot provides baseline; user's local edits layer on top
+      statusMap = { ...(data.statusMap || {}), ...localSaved };
+      localStorage.setItem(CRM_KEY, JSON.stringify(statusMap));
+
+      refreshKpis();
+      render();
+    }
+
+    function setStatus(slug, st) {
+      statusMap[slug] = st;
+      localStorage.setItem(CRM_KEY, JSON.stringify(statusMap));
+      if (IS_LOCALHOST) {
+        fetch('/api/january-50/status', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ slug, status: st })
+        }).catch(() => {});
+      }
+      refreshKpis();
+      render();
+    }
+
+    function refreshKpis() {
+      const sent = clients.filter(c => statusMap[c.slug] === 'sent').length;
+      const hot = clients.filter(c => statusMap[c.slug] === 'reply').length;
+      const paid = clients.filter(c => statusMap[c.slug] === 'paid').length;
+      const skip = clients.filter(c => statusMap[c.slug] === 'no_whatsapp').length;
+      const rem = clients.filter(c => !statusMap[c.slug] || statusMap[c.slug] === 'todo').length;
+      const deliveredTotal = sent + hot + paid;
+
+      document.getElementById('kSent').textContent = deliveredTotal;
+      document.getElementById('kHot').textContent = hot;
+      document.getElementById('kPaid').textContent = paid;
+      document.getElementById('kSkipped').textContent = skip;
+      document.getElementById('btnHotCnt').textContent = hot;
+      document.getElementById('tabHotCount').textContent = hot;
+      document.getElementById('tabSentCount').textContent = deliveredTotal;
+      document.getElementById('tabRemCount').textContent = rem;
+      document.getElementById('queueProgressBadge').textContent = `${deliveredTotal} / ${clients.length} DELIVERED (${hot} HOT)`;
+    }
+
+    function filterHotReplies() {
+      setDomain('hot_only', document.getElementById('tabBtnHot'));
+    }
+    function filterAllSent() {
+      setDomain('sent_only', document.getElementById('tabBtnSent'));
+    }
+
+    function setDomain(d, btn) {
+      activeDomain = d;
+      document.querySelectorAll('.ftab').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      render();
+    }
+
+    // Works Online Over HTTPS (GitHub Pages) AND Locally: Copies Sample Image to OS Clipboard + Opens whatsapp:// Desktop App!
+    async function copyImageAndOpenDesktop(idx) {
+      const c = clients[idx];
+      if (!c) return;
+
+      // If on localhost with PowerShell engine running, use native auto-send/stage endpoint
+      if (IS_LOCALHOST) {
+        toast(`Staging #${String(c.id).padStart(2, '0')} ${c.name} in local WhatsApp Desktop...`);
+        try {
+          const res = await fetch('/api/january-50/dispatch-desktop', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ slug: c.slug, autoPaste: false, autoSend: false })
+          });
+          if (res.ok) {
+            toast(`Opened WhatsApp Desktop & copied 300-DPI sample image to Clipboard — press Ctrl+V & Enter!`);
+            return;
+          }
+        } catch (_) {}
+      }
+
+      // Pure Browser HTTPS Clipboard Image Copy + whatsapp:// URI Deep-Link (Works Anywhere!)
+      let copiedImg = false;
+      if (c.sampleJpgUrl && navigator.clipboard && window.ClipboardItem) {
+        try {
+          const img = new Image();
+          img.crossOrigin = 'anonymous';
+          await new Promise((resolve, reject) => {
+            img.onload = resolve;
+            img.onerror = reject;
+            img.src = c.sampleJpgUrl;
+          });
+          const canvas = document.createElement('canvas');
+          canvas.width = img.naturalWidth;
+          canvas.height = img.naturalHeight;
+          canvas.getContext('2d').drawImage(img, 0, 0);
+          const pngBlob = await new Promise(r => canvas.toBlob(r, 'image/png'));
+          await navigator.clipboard.write([new ClipboardItem({ 'image/png': pngBlob })]);
+          copiedImg = true;
+        } catch (_) {}
+      }
+
+      window.location.href = c.whatsappDesktopUri;
+      toast(copiedImg
+        ? `Sample image copied to Clipboard! Opening WhatsApp Desktop — press Ctrl+V & Enter.`
+        : `Opening WhatsApp Desktop for ${c.name}...`);
+    }
+
+    // Mobile Native Share (Android/iOS attaches actual JPEG file + pitch text into WhatsApp App!) or wa.me fallback
+    async function mobileShareOrWaWeb(idx) {
+      const c = clients[idx];
+      if (!c) return;
+      if (navigator.canShare && c.sampleJpgUrl) {
+        try {
+          const resp = await fetch(c.sampleJpgUrl);
+          const blob = await resp.blob();
+          const file = new File([blob], `${c.slug}-2027-sample.jpg`, { type: 'image/jpeg' });
+          if (navigator.canShare({ files: [file] })) {
+            await navigator.share({
+              title: `${c.name} — 2027 Campaign Proof`,
+              text: c.whatsappPitch,
+              files: [file]
+            });
+            return;
+          }
+        } catch (_) {}
+      }
+      window.open(c.whatsappSendUrl, '_blank');
+    }
+
+    function buildClosingQuote(c) {
+      return [
+        `Glad you like the direction for ${c.name}! For your January 2027 rollout, I can finalize the clean unwatermarked package within 24 hours:`,
+        ``,
+        `1. Option A — Essential January Campaign Pack (KES 8,500): Clean Print-Ready 2027 Catalogue/Rate Schedule PDF + 6 custom high-res Instagram & WhatsApp Status campaign plates tailored to your exact prices & items.`,
+        `2. Option B — Complete Q1 Brand & Print Suite (${c.deliverableOffer}): Full multi-page booklet/catalogue + print flyers + 12 custom January/February social campaign graphics.`,
+        ``,
+        `Send over your current 2027 price/service list (or a quick photo of it) and a 50% M-Pesa deposit to start, and I will have your finals ready by tomorrow afternoon. Which option works best for ${c.name}?`
+      ].join('\n');
+    }
+
+    function buildFollowUpMsg(c) {
+      return `Morning ${c.name} team — quick check: did you get a chance to review the 2027 campaign & catalogue proof board I shared for your January rush (${c.publicUrl})? Happy to drop in 3 of your exact flagship items/rates today if you want to finalize it for January.`;
+    }
+
+    function copyClosingQuote(idx) {
+      const c = clients[idx];
+      if (!c) return;
+      navigator.clipboard.writeText(buildClosingQuote(c));
+      toast(`Copied 2-Tier M-Pesa Closing Quote for ${c.name}!`);
+    }
+
+    function openFollowUpWa(idx) {
+      const c = clients[idx];
+      if (!c) return;
+      const msg = buildFollowUpMsg(c);
+      const digits = c.phone.replace(/[^0-9]/g, '');
+      navigator.clipboard.writeText(msg).catch(() => {});
+      window.location.href = `whatsapp://send?phone=${digits}&text=${encodeURIComponent(msg)}`;
+      toast(`Opening 24-Hr Follow-Up in WhatsApp for ${c.name}!`);
+    }
+
+    async function dispatchNextLocal() {
+      if (!IS_LOCALHOST) return;
+      const next = clients.find(c => !statusMap[c.slug] || statusMap[c.slug] === 'todo');
+      if (!next) { toast('All 50 clients already processed!'); return; }
+      const res = await fetch('/api/january-50/dispatch-desktop', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ slug: next.slug, autoPaste: true, autoSend: true })
+      });
+      const d = await res.json();
+      if (d.ok) {
+        statusMap[next.slug] = d.newStatus || 'sent';
+        localStorage.setItem(CRM_KEY, JSON.stringify(statusMap));
+        refreshKpis();
+        render();
+      }
+    }
+
+    function exportCrmJson() {
+      const blob = new Blob([JSON.stringify(statusMap, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `january-50-crm-backup-${new Date().toISOString().slice(0,10)}.json`;
+      a.click();
+    }
+
+    function render() {
+      const q = (document.getElementById('q').value || '').toLowerCase().trim();
+
+      // Put Hot Replies right at top when viewing 'all'
+      const ordered = [...clients].sort((a, b) => {
+        const sa = statusMap[a.slug] === 'reply' ? 1 : 0;
+        const sb = statusMap[b.slug] === 'reply' ? 1 : 0;
+        if (sa !== sb) return sb - sa;
+        return a.id - b.id;
+      });
+
+      const html = ordered.map((c) => {
+        const origIdx = clients.findIndex(x => x.slug === c.slug);
+        const st = statusMap[c.slug] || 'todo';
+        if (activeDomain === 'hot_only' && st !== 'reply') return '';
+        if (activeDomain === 'sent_only' && !['sent', 'reply', 'paid'].includes(st)) return '';
+        if (activeDomain === 'remaining' && st !== 'todo') return '';
+        if (!['all', 'hot_only', 'sent_only', 'remaining'].includes(activeDomain) && c.domain !== activeDomain) return '';
+
+        const hay = (c.name + ' ' + c.city + ' ' + c.address + ' ' + c.phone + ' ' + c.sectorLabel).toLowerCase();
+        if (q && !hay.includes(q)) return '';
+
+        const geoLabel = GEO_NAMES[(c.id - 1) % 6];
+        const isHot = st === 'reply';
+
+        return `
+          <article class="card ${isHot ? 'is-hot' : ''}">
+            <div class="card-top">
+              <span class="idx-pill" style="${isHot ? 'background:#D97706;' : ''}">
+                ${isHot ? 'HOT REPLY // ' : ''}NO. ${String(c.id).padStart(2, '0')} // ${c.archetype}
+              </span>
+              <select class="status-sel" onchange="setStatus('${c.slug}', this.value)">
+                <option value="todo" ${st === 'todo' ? 'selected' : ''}>TO PITCH</option>
+                <option value="sent" ${st === 'sent' ? 'selected' : ''}>DELIVERED ON WA</option>
+                <option value="reply" ${st === 'reply' ? 'selected' : ''}>HOT REPLY</option>
+                <option value="paid" ${st === 'paid' ? 'selected' : ''}>PAID KES</option>
+                <option value="no_whatsapp" ${st === 'no_whatsapp' ? 'selected' : ''}>NOT ON WA (SKIP)</option>
+              </select>
+            </div>
+
+            <a href="${c.publicUrl}" target="_blank" class="preview-frame" title="Open live interactive proof board">
+              ${c.sampleJpgUrl ? `<img src="${c.sampleJpgUrl}" loading="lazy" alt="${c.name}" />` : ''}
+              <span class="geo-badge">${geoLabel}</span>
+            </a>
+
+            <div class="card-body">
+              <div>
+                <div class="sector-line">${c.sectorLabel}</div>
+                <h3 class="client-title">${c.name}</h3>
+                <div class="contact-row">${c.phone} &bull; ${c.city}</div>
+              </div>
+
+              <div class="offer-box">
+                <strong>Offer:</strong> ${c.deliverableOffer}
+              </div>
+
+              <div class="actions">
+                <button class="btn btn-green span-2" onclick="copyImageAndOpenDesktop(${origIdx})">
+                  Copy Sample Image + Open WhatsApp Desktop
+                </button>
+                <button class="btn btn-blue" onclick="mobileShareOrWaWeb(${origIdx})">
+                  Mobile Share / wa.me
+                </button>
+                <button class="btn btn-gold" onclick="copyClosingQuote(${origIdx})">
+                  Copy 2-Tier Closing Quote
+                </button>
+                <button class="btn" onclick="openFollowUpWa(${origIdx})">
+                  24-Hr Follow-Up WA
+                </button>
+                ${c.sampleJpgUrl ? `<a href="${c.sampleJpgUrl}" download class="btn">Download Sample JPG</a>` : `<a href="${c.publicUrl}" target="_blank" class="btn">Live Proof ↗</a>`}
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+      document.getElementById('grid').innerHTML = html || '<div style="padding:24px; font-weight:600;">No matching clients in this view.</div>';
+    }
+
+    init();
+  </script>
+</body>
+</html>

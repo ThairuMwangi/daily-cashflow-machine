@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Access Movers Kenya — 2027 Brand &amp; Campaign Direction by Daniel Thairu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #121316;
+      --surface: #1B1D22;
+      --ink: #F4F4F6;
+      --accent: #E1251B;
+      --accent-ink: #FFFFFF;
+      --muted: #9A9EA8;
+      --rule: #323640;
+      --font-display: 'DM Serif Display', Georgia, serif;
+      --font-body: 'Work Sans', sans-serif;
+      --font-mono: 'IBM Plex Mono', monospace;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #DCD9D0;
+      color: var(--ink);
+      font-family: var(--font-body);
+      -webkit-font-smoothing: antialiased;
+      padding: 0 0 60px;
+    }
+
+    .studio-colophon-bar {
+      background: #111111;
+      color: #F4F1EA;
+      padding: 11px 4%;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      border-bottom: 3px solid var(--accent);
+    }
+
+    .board-wrap {
+      max-width: 1260px;
+      margin: 28px auto 0;
+      padding: 0 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .plate {
+      background: var(--bg);
+      color: var(--ink);
+      border: 1.5px solid var(--rule);
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.14);
+    }
+
+    .display-h1 {
+      font-family: var(--font-display);
+      font-weight: 400;
+      letter-spacing: -0.015em;
+      line-height: 1.0;
+      text-transform: none;
+      font-size: clamp(36px, 4.2vw, 56px);
+    }
+    .editorial-sub {
+      font-size: 15.5px;
+      line-height: 1.55;
+      color: var(--muted);
+      max-width: 540px;
+    }
+    .mono-sm {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .accent-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 5px 11px;
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+    .monogram-seal {
+      width: 46px;
+      height: 46px;
+      border: 1.5px solid var(--ink);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+    .cover-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .meta-bar {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* GEOMETRY 0 */
+    .hero-g0 { display: grid; grid-template-columns: 1.25fr 0.95fr; min-height: 540px; }
+    .g0-left { padding: 44px; display: flex; flex-direction: column; justify-content: space-between; gap: 28px; border-right: 1.5px solid var(--rule); }
+    .g0-main { display: flex; flex-direction: column; gap: 14px; }
+    .hook-strip { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding-top: 18px; border-top: 1px solid var(--rule); font-size: 13px; font-weight: 600; }
+    .g0-right { position: relative; min-height: 420px; }
+    .img-caption { position: absolute; bottom: 0; left: 0; right: 0; background: rgba(12,12,14,0.82); color: #fff; padding: 12px 18px; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.1em; display: flex; justify-content: space-between; }
+
+    /* GEOMETRY 1 */
+    .hero-g1 { padding: 38px 44px 44px; }
+    .g1-top-meta { display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.1em; padding-bottom: 12px; border-bottom: 1px solid var(--rule); color: var(--muted); }
+    .g1-brand-banner { font-family: var(--font-display); font-size: clamp(32px, 4vw, 52px); text-transform: uppercase; letter-spacing: 0.03em; padding: 14px 0; border-bottom: 2px solid var(--ink); margin-bottom: 28px; }
+    .g1-body { display: grid; grid-template-columns: 1.35fr 0.85fr; gap: 34px; align-items: stretch; }
+    .g1-photo-frame { height: 390px; border: 1px solid var(--rule); }
+    .g1-editorial-col { display: flex; flex-direction: column; justify-content: space-between; }
+    .g1-callout { margin-top: 22px; padding: 16px; background: var(--surface); border-left: 4px solid var(--accent); font-size: 13.5px; }
+
+    /* GEOMETRY 2 */
+    .hero-g2 { display: grid; grid-template-columns: 68px 1fr; min-height: 540px; }
+    .g2-spine { background: var(--accent); color: var(--accent-ink); display: flex; align-items: center; justify-content: center; border-right: 1.5px solid var(--rule); }
+    .g2-spine span { writing-mode: vertical-rl; transform: rotate(180deg); font-family: var(--font-mono); font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; }
+    .g2-content { display: flex; flex-direction: column; }
+    .g2-upper { display: grid; grid-template-columns: 1fr 220px; border-bottom: 1.5px solid var(--rule); }
+    .g2-copy { padding: 38px 40px; }
+    .g2-color-block { background: var(--surface); border-left: 1.5px solid var(--rule); padding: 28px; display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; }
+    .big-monogram { font-family: var(--font-display); font-size: 54px; line-height: 1; }
+    .g2-lower { display: grid; grid-template-columns: 1.1fr 0.9fr; flex: 1; }
+    .g2-img-box { min-height: 270px; border-right: 1.5px solid var(--rule); }
+    .g2-img-side { padding: 28px 34px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px; }
+    .ruled-kv { display: flex; justify-content: space-between; gap: 12px; font-size: 12px; padding-top: 10px; border-top: 1px solid var(--rule); }
+    .ruled-kv span { font-family: var(--font-mono); color: var(--muted); }
+
+    /* GEOMETRY 3 */
+    .hero-g3 { padding: 36px 44px 44px; }
+    .g3-stage { display: grid; grid-template-columns: 0.95fr 1.2fr 0.75fr; gap: 32px; margin-top: 28px; align-items: center; }
+    .g3-tall-img { height: 420px; border: 1px solid var(--rule); }
+    .g3-divider { width: 64px; height: 2px; background: var(--accent); margin: 22px 0 14px; }
+    .g3-detail-col { display: flex; flex-direction: column; gap: 18px; }
+    .g3-detail-img { height: 260px; border: 1px solid var(--rule); }
+    .g3-colophon { padding: 16px; background: var(--surface); border: 1px solid var(--rule); }
+
+    /* GEOMETRY 4 */
+    .hero-g4 { display: flex; flex-direction: column; }
+    .g4-telemetry { display: grid; grid-template-columns: repeat(4, 1fr); border-bottom: 1.5px solid var(--rule); background: var(--surface); }
+    .g4-telemetry > div { padding: 14px 20px; border-right: 1px solid var(--rule); font-size: 12.5px; }
+    .g4-telemetry > div:last-child { border-right: none; }
+    .mono-lbl { display: block; font-family: var(--font-mono); font-size: 10px; color: var(--muted); letter-spacing: 0.1em; margin-bottom: 3px; }
+    .g4-grid { display: grid; grid-template-columns: 0.95fr 1.05fr; min-height: 450px; }
+    .g4-visual { border-right: 1.5px solid var(--rule); min-height: 400px; }
+    .g4-spec-hero { padding: 44px; display: flex; flex-direction: column; justify-content: center; }
+    .g4-accent-panel { margin-top: 28px; padding: 18px 20px; background: var(--accent); color: var(--accent-ink); }
+
+    /* GEOMETRY 5 */
+    .hero-g5 { padding: 38px 44px 44px; }
+    .g5-header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 20px; border-bottom: 1.5px solid var(--rule); margin-bottom: 28px; }
+    .g5-header .monogram-seal { margin-bottom: 0; }
+    .g5-year { font-family: var(--font-display); font-size: 64px; line-height: 0.85; color: var(--accent); }
+    .g5-split { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; align-items: stretch; }
+    .g5-card { background: var(--surface); border: 1.5px solid var(--rule); padding: 36px; display: flex; flex-direction: column; justify-content: center; }
+    .g5-photo-pair { display: grid; grid-template-rows: 1.3fr 0.9fr; gap: 16px; }
+    .g5-p1, .g5-p2 { border: 1px solid var(--rule); overflow: hidden; max-height: 250px; }
+
+    /* PLATE II & III: CATALOGUE MATRIX + SOCIAL CAMPAIGN EXECUTION */
+    .lower-board {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+    }
+    .cat-plate { padding: 36px 40px; display: flex; flex-direction: column; justify-content: space-between; }
+    .plate-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .cat-list { margin-top: 22px; border-top: 1.5px solid var(--rule); }
+    .cat-row {
+      display: grid;
+      grid-template-columns: 130px 1fr auto;
+      gap: 16px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--rule);
+      align-items: baseline;
+    }
+    .cat-idx { font-family: var(--font-mono); font-size: 11px; color: var(--muted); }
+    .cat-title { font-weight: 700; font-size: 15.5px; margin-bottom: 4px; }
+    .cat-spec { font-size: 13px; color: var(--muted); line-height: 1.45; }
+    .cat-price {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      white-space: nowrap;
+    }
+    .cat-footer {
+      margin-top: 24px;
+      padding-top: 16px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+    }
+
+    /* SOCIAL CAMPAIGN PAIR (1:1 FEED + 9:16 STORY) */
+    .social-plate { padding: 32px; background: var(--surface); }
+    .social-pair {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 16px;
+      margin-top: 18px;
+      align-items: stretch;
+    }
+    .mock-feed {
+      background: var(--bg);
+      border: 1.5px solid var(--rule);
+      aspect-ratio: 1 / 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 20px;
+      position: relative;
+    }
+    .mock-story {
+      background: var(--ink);
+      color: var(--bg);
+      border: 1.5px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      min-height: 310px;
+    }
+    .story-img { height: 145px; width: 100%; object-fit: cover; }
+    .story-copy { padding: 16px; display: flex; flex-direction: column; justify-content: space-between; flex: 1; gap: 10px; }
+
+    /* REFINED NON-DESTRUCTIVE STUDIO WATERMARK */
+    .wm-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 40;
+      background-image: url('./watermark.png');
+      background-repeat: repeat;
+      background-size: 300px auto;
+      opacity: 0.14;
+      mix-blend-mode: multiply;
+    }
+    .wm-dark { mix-blend-mode: screen; opacity: 0.11; }
+
+    @media (max-width: 960px) {
+      .hero-g0, .g1-body, .hero-g2, .g2-upper, .g2-lower, .g3-stage, .g4-telemetry, .g4-grid, .g5-split, .lower-board, .social-pair {
+        grid-template-columns: 1fr;
+      }
+      .g2-spine { padding: 10px; }
+      .g2-spine span { writing-mode: horizontal-tb; transform: none; }
+      .cat-row { grid-template-columns: 1fr; gap: 6px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="studio-colophon-bar">
+    <span>STUDIO CAMPAIGN PROOF // PREPARED FOR ACCESS MOVERS KENYA</span>
+    <span>ART DIRECTION: DANIEL THAIRU — 10 YRS DESIGN &amp; CS (AUTOHAUS TARMAC &amp; ROSSO)</span>
+  </div>
+
+  <main class="board-wrap">
+    <div style="position:relative;">
+      
+      <section class="plate hero-g1">
+        <div class="g1-masthead">
+          <div class="g1-top-meta">
+            <span>EDITION 2027.01 // NO. 44</span>
+            <span>NAIROBI, KENYA</span>
+            <span>DIRECT LINE: +254 726 929 566</span>
+          </div>
+          <div class="g1-brand-banner">Access Movers Kenya</div>
+        </div>
+        <div class="g1-body">
+          <div class="g1-photo-frame">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=85" alt="Access Movers Kenya" class="cover-img" />
+          </div>
+          <div class="g1-editorial-col">
+            <span class="accent-tag">HOME, OFFICE &amp; INTER-COUNTY MOVERS</span>
+            <h1 class="display-h1" style="font-size:38px; margin-top:16px;">Move House or Office Without Lifting a Single Box.</h1>
+            <p class="editorial-sub" style="margin-top:14px;">Trained Uniformed Crew, Enclosed Trucks &amp; Inter-County Relocations Across Kenya.</p>
+            <div class="g1-callout">
+              <div class="mono-sm">Q1 / JANUARY BRIEF</div>
+              <div style="margin-top:6px; font-weight:600;">New Year Lease Move? Get a Free 3-Minute WhatsApp Video Survey Quote</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="wm-layer wm-dark"></div>
+    </div>
+
+    <div class="lower-board">
+      <!-- PLATE II: 2027 STRUCTURED CATALOGUE & SPEC SHEET -->
+      <section class="plate cat-plate">
+        <div class="wm-layer wm-dark"></div>
+        <div>
+          <div class="plate-eyebrow">PLATE 02 // 2027 COMMERCIAL CATALOGUE &amp; RATE SCHEDULE</div>
+          <h2 style="font-family:var(--font-display); font-size:28px; letter-spacing:-0.015em;">Access Movers Kenya — Signature Offerings</h2>
+          <div class="cat-list">
+            
+    <div class="cat-row">
+      <div class="cat-idx">01 // ACM-01</div>
+      <div class="cat-main">
+        <div class="cat-title">White-Glove Nairobi House Moving</div>
+        <div class="cat-spec">Kitchen Crockery Packing, DSTV/Curtain Re-Fixing &amp; Bed Assembly</div>
+      </div>
+      <div class="cat-price">All-Inclusive</div>
+    </div>
+  
+    <div class="cat-row">
+      <div class="cat-idx">02 // ACM-02</div>
+      <div class="cat-main">
+        <div class="cat-title">Nairobi to Mombasa, Kisumu, Nakuru &amp; Eldoret</div>
+        <div class="cat-spec">Dedicated Long-Distance Enclosed Moving Trucks</div>
+      </div>
+      <div class="cat-price">Inter-County</div>
+    </div>
+  
+    <div class="cat-row">
+      <div class="cat-idx">03 // ACM-03</div>
+      <div class="cat-main">
+        <div class="cat-title">Commercial &amp; NGO Office Transfers</div>
+        <div class="cat-spec"> workstations, Safes, Server Racks &amp; Archive Filing</div>
+      </div>
+      <div class="cat-price">Request Survey</div>
+    </div>
+  
+          </div>
+        </div>
+        <div class="cat-footer">
+          <span>ADDRESS: Nairobi Logistics &amp; Storage Operations</span>
+          <span>DIRECT WHATSAPP / TEL: <strong>+254 726 929 566</strong></span>
+        </div>
+      </section>
+
+      <!-- PLATE III: SOCIAL CAMPAIGN ART DIRECTION (1:1 FEED + 9:16 STATUS) -->
+      <section class="plate social-plate">
+        <div class="wm-layer wm-dark"></div>
+        <div class="plate-eyebrow">PLATE 03 // INSTAGRAM &amp; WHATSAPP STATUS CAMPAIGN SYSTEM</div>
+        <div style="font-size:13px; color:var(--muted);">Cohesive 1080x1080 Feed Editorial + 1080x1920 Vertical Status Plate</div>
+
+        <div class="social-pair">
+          <div class="mock-feed">
+            <div class="mono-sm" style="display:flex; justify-content:space-between;">
+              <span>01 / FEED</span>
+              <span>2027</span>
+            </div>
+            <div>
+              <div style="width:28px; height:3px; background:var(--accent); margin-bottom:10px;"></div>
+              <div style="font-family:var(--font-display); font-size:22px; line-height:1.02;">Move House or Office Without Lifting a Single Box.</div>
+            </div>
+            <div style="font-family:var(--font-mono); font-size:10px; border-top:1px solid var(--rule); padding-top:8px; display:flex; justify-content:space-between;">
+              <span>ACCESS MOVERS KENYA</span>
+              <span>+254 726 929 566</span>
+            </div>
+          </div>
+
+          <div class="mock-story">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=85" alt="Campaign Story" class="story-img" />
+            <div class="story-copy">
+              <div style="font-family:var(--font-mono); font-size:9.5px; letter-spacing:0.12em; color:var(--accent);">JANUARY 2027</div>
+              <div style="font-family:var(--font-display); font-size:15px; line-height:1.12; overflow-wrap:break-word; hyphens:auto;">White-Glove Nairobi House Moving</div>
+              <div style="font-family:var(--font-mono); font-size:9.5px; padding:6px 8px; background:var(--accent); color:var(--accent-ink); text-align:center;">
+                INQUIRE: +254 726 929 566
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+</body>
+</html>
